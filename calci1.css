@@ -1,0 +1,62 @@
+body {
+  font-family: Arial, sans-serif;
+  text-align: center;
+  background-image: url('https://images.unsplash.com/photo-1588702547923-7093a6c3ba33');
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  margin: 0;
+}
+
+.section {
+  background: white;
+  padding: 30px 40px;
+  border-radius: 12px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.2);
+  display: flex;
+  flex-direction: column;  /* <– makes items appear one below another */
+  align-items: center;
+}
+
+input, select, button {
+  margin: 10px 0;         /* <– vertical spacing */
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  width: 250px;           /* <– uniform width for all inputs */
+  font-size: 16px;
+  box-sizing: border-box;
+}
+
+button {
+  background-color: #4CAF50;
+  color: white;
+  cursor: pointer;
+  border: none;
+  transition: background-color 0.3s ease;
+}
+
+button:hover {
+  background-color: #45a049;
+}
+
+h3 {
+  margin-top: 15px;
+  font-size: 18px;
+  color: #333;
+}
+
+.footer {
+  margin-top: 30px;
+  padding: 10px;
+  color: white;
+  background-color: red;
+  width: 100%;
+  text-align: center;
+  font-weight: bold;
+  position: fixed;
+  bottom: 0;
+  left: 0;
+}
